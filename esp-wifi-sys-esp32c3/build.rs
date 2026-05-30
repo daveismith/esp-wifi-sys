@@ -19,6 +19,12 @@ fn main() {
         "wpa_supplicant",
         "printf",
         "regulatory",
+        "mbedtls",
+        "mbedtls_idf",
+        "mbedx509",
+        "mbedcrypto",
+        "everest",
+        "p256m",
     ];
 
     for lib in libs {
